@@ -184,6 +184,11 @@ issue. The report contains no conversation text.
 4. Remove Hopback from System Settings → Privacy & Security → Accessibility, and from General →
    Login Items if it is still listed.
 
+## Support
+
+Hopback is free and MIT-licensed. If it saves you time and you'd like to say thanks, you can
+[buy me a coffee or send Bitcoin](https://zexa.se/support). Stars, bug reports and ideas help just as much.
+
 ## Licence
 
 MIT — see [LICENSE](LICENSE). Website: <https://hopback.zexa.se>.
