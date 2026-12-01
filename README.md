@@ -187,7 +187,7 @@ issue. The report contains no conversation text.
 ## Support
 
 Hopback is free and MIT-licensed. If it saves you time and you'd like to say thanks, you can
-[buy me a coffee or send Bitcoin](https://zexa.se/support). Stars, bug reports and ideas help just as much.
+[buy me a coffee or send Bitcoin](https://zexa.se/support?ref=gh-hopback). Stars, bug reports and ideas help just as much.
 
 ## Licence
 
